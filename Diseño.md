@@ -45,3 +45,7 @@
 6. Publicación y Game Jam (Diseño, Gestión, Producción y Publicación).
 
 Los post-it en cada una de las escenas simbolizan la gestión del proyecto del módulo Diseño, Gestión, Producción y Publicación.
+
+## Grabación de las tomas en Realidad Mixta
+
+Para que la interacción entre el personaje y la realidad quede de forma realista, se propone hacer una aplicación en Unity que haga uso de la Realidad Aumentada (Planos) y grabar la reproducción de esa aplicación.
