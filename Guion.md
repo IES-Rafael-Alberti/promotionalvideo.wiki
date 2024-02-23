@@ -14,3 +14,4 @@
 
 # Storyboard
 
+![Storyboard del guión](https://github.com/IES-Rafael-Alberti/promotionalvideo/blob/main/storyboard.png?raw=true)
