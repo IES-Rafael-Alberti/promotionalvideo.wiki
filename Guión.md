@@ -16,9 +16,14 @@
 
 ![Storyboard del guión](https://github.com/IES-Rafael-Alberti/promotionalvideo/blob/main/storyboard.png?raw=true)
 
-1 - Pan de sketches (5 a 7) a el dibujo en 2D en las pantallas (Pixel Art y estilizado). Hay un post-it que indica "Sprint 1 - Diseño 2D del personaje".
-2 - Animación de "impresión 3D" de la malla o animación del mismo tipo desde a la malla a la malla con texturas. Hay un post-it que indica "Sprint 2 - Modelado 3D del personaje".
-3 - Toma de un alumno poniéndose las Meta Quest Pro. A continuación, desde su punto de vista subjetivo, se ve como el personaje sale de la pantalla del ordenador y cae de la mesa al suelo al intentar andar. Hay un post-it que indica "Sprint 3 - Animaciones".
-4 - En la pantalla del ordenador se ve código de programación que provoca que el personaje (en la realidad) ande de forma simple o salude. Hay un post-it que indica "Sprint 4 - Programación del movimiento". 
-5 - En la pantalla del ordenador se ve código de programación que provoca que el personaje (en la realidad) ataque y/o se defienda con el escudo. Hay un post-it que indica "Sprint 5 - Programación de IA".
-6 - Grabación desde la puerta de entrada del instituto hacia afuera. Se ve el personaje de espaldas, bajando las escaleras y en el horizonte aparecen de forma épica las palabras "GAME JAM". Hay un post-it que indica "Sprint 6 - Publicación".
+1. Pan de sketches (5 a 7) a el dibujo en 2D en las pantallas (Pixel Art y estilizado). Hay un post-it que indica "Sprint 1 - Diseño 2D del personaje".
+
+2. Animación de "impresión 3D" de la malla o animación del mismo tipo desde a la malla a la malla con texturas. Hay un post-it que indica "Sprint 2 - Modelado 3D del personaje".
+
+3. Toma de un alumno poniéndose las Meta Quest Pro. A continuación, desde su punto de vista subjetivo, se ve como el personaje sale de la pantalla del ordenador y cae de la mesa al suelo al intentar andar. Hay un post-it que indica "Sprint 3 - Animaciones".
+
+4. En la pantalla del ordenador se ve código de programación que provoca que el personaje (en la realidad) ande de forma simple o salude. Hay un post-it que indica "Sprint 4 - Programación del movimiento".
+ 
+5. En la pantalla del ordenador se ve código de programación que provoca que el personaje (en la realidad) ataque y/o se defienda con el escudo. Hay un post-it que indica "Sprint 5 - Programación de IA".
+
+6. Grabación desde la puerta de entrada del instituto hacia afuera. Se ve el personaje de espaldas, bajando las escaleras y en el horizonte aparecen de forma épica las palabras "GAME JAM". Hay un post-it que indica "Sprint 6 - Publicación".
