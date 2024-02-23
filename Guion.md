@@ -1,4 +1,4 @@
-# Esquema:
+# Esquema
 
 * Dos personajes de fantasía épica: caballero y mago
 * Idea posible: bueno (caballero) y malo (mago) de la historia.
@@ -11,3 +11,6 @@
     * Antihéroe
     * Representa al Boss de los juegos, del que programamos su inteligencia artificial en el módulo de IA
     * En los módulos de arte y diseño, creamos su aspecto, su historia
+
+# Storyboard
+
