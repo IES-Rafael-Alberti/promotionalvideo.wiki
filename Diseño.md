@@ -27,3 +27,21 @@
 5. En la pantalla del ordenador se ve código de programación que provoca que el personaje (en la realidad) ataque y/o se defienda con el escudo. Hay un post-it que indica "Sprint 5 - Programación de IA".
 
 6. Grabación desde la puerta de entrada del instituto hacia afuera. Se ve el personaje de espaldas, bajando las escaleras y en el horizonte aparecen de forma épica las palabras "GAME JAM". Hay un post-it que indica "Sprint 6 - Publicación".
+
+# Ideas
+
+## Cada toma representa un módulo
+
+1. Concept Art y Diseño 2D (Diseño 2D y 3D).
+
+2. Modelado 3D (Diseño 2D y 3D).
+
+3. Realidad Mixta (Realidad Virtual y Realidad Aumentada).
+
+4. Programación básica (Programación de Motores).
+
+5. Programación de IA (Programación de IA y en red).
+
+6. Publicación y Game Jam (Diseño, Gestión, Producción y Publicación).
+
+Los post-it en cada una de las escenas simbolizan la gestión del proyecto del módulo Diseño, Gestión, Producción y Publicación.
