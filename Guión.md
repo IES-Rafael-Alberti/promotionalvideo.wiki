@@ -7,7 +7,7 @@
     * Héroe
     * Representa al MC de los juegos, del que programamos sus controles en el módulo de Motores
     * En los módulos de arte y diseño, creamos su aspecto, su historia, su mundo
-* Mago
+* Mago -> Pospuesto
     * Antihéroe
     * Representa al Boss de los juegos, del que programamos su inteligencia artificial en el módulo de IA
     * En los módulos de arte y diseño, creamos su aspecto, su historia
