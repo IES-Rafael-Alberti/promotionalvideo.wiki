@@ -2,7 +2,7 @@
 
 * [ ] 6 post-it.
 
-* [ ] Sketches (5 a 7). Hay 1.
+* [ ] Sketches (5 a 7). Hay 2.
 
 * [ ] Arte 2D estilizado. Falta poco.
 
