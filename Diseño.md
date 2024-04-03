@@ -26,7 +26,7 @@
  
 5. En la pantalla del ordenador se ve código de programación que provoca que el personaje (en la realidad) ataque y/o se defienda con el escudo. Hay un post-it que indica "Sprint 5 - Programación de IA".
 
-6. Grabación desde la puerta de entrada del instituto hacia afuera. Se ve el personaje de espaldas, bajando las escaleras y en el horizonte aparecen de forma épica las palabras "GAME JAM". El personaje suelta la espada y el escudo. Hay un post-it que indica "Sprint 6 - Publicación".
+6. Grabación desde la puerta de entrada del instituto hacia afuera. Se ve el personaje de espaldas, bajando las escaleras y en el horizonte aparecen de forma épica las palabras "GAME JAM". El personaje suelta la espada y el escudo. Hay un post-it que indica "Sprint 6 - Publicación". Estaría bien que el post-it estuviese volando y al final "se pegue" a la cámara.
 
 # Ideas
 
