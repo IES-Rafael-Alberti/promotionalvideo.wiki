@@ -6,7 +6,7 @@
 
 * [ ] Arte 2D estilizado. Falta poco.
 
-* [ ] Arte 2D Pixel Art.
+* [ ] Arte 2D Pixel Art. En proceso.
 
 ## Toma 2
 
@@ -16,7 +16,7 @@
 
 ## Toma 3
 
-* [ ] Aplicación AR Unity.
+* [X] Aplicación AR Unity.
 
 * [X] Animación saliendo de la pantalla y cayendo sobre el suelo.
 
