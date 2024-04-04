@@ -4,21 +4,21 @@
 
 * [ ] Sketches (5 a 7). Hay 2.
 
-* [ ] Arte 2D estilizado. Falta poco.
+* [X] Arte 2D estilizado.
 
-* [ ] Arte 2D Pixel Art. En proceso.
+* [X] Arte 2D Pixel Art.
 
 ## Toma 2
 
 * [x] Modelado 3D del personaje.
 
-* [ ] Animación de mesh render. A la mitad.
+* [X] Animación de mesh render.
 
 ## Toma 3
 
 * [X] Aplicación AR Unity.
 
-* [X] Animación saliendo de la pantalla y cayendo sobre el suelo.
+* [ ] Animación saliendo de la pantalla y cayendo sobre el suelo. En proceso. (¿Probar brillo?)
 
 ## Toma 4
 
@@ -30,7 +30,7 @@
 
 * [ ] Código de programación IA.
 
-* [ ] Animación de programación IA.
+* [X] Animación de programación IA.
 
 ## Toma 6
 
