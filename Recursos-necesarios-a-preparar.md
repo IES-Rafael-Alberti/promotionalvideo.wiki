@@ -1,8 +1,8 @@
 ## Toma 1
 
-* [ ] 6 post-it.
+* [X] 6 post-it.
 
-* [ ] Sketches (5 a 7). Hay 3.
+* [X] Sketches (5 a 7). Hay 3.
 
 * [X] Arte 2D estilizado.
 
